@@ -1,0 +1,6 @@
+{
+  "name": "LeadPipeline RD — Extractor Inmobiliario",
+  "description": "Arquitectura en Python para rastreo de obras en construcción, fideicomisos activos y enriquecimiento CRM en República Dominicana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
